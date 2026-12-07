@@ -1,0 +1,436 @@
+{
+ "params": {
+  "slots": 16,
+  "slot_len": 20,
+  "queue": 32,
+  "n_tune": 2000,
+  "n_eval": 5000,
+  "c_wait": 1.5,
+  "c_over": 14.7,
+  "c_idle_slot": 196.0,
+  "base_ratio": 6.533333333333334,
+  "arrival": [
+   -10.0,
+   6.0
+  ],
+  "service_scale": 1.301890185095381,
+  "hangu_mean": 13.365182562402692,
+  "hangu_sd": 6.214754336408488,
+  "scaled_sd": 8.090927673349169,
+  "lognormal": [
+   2.7585958957898327,
+   0.44243487753713756
+  ]
+ },
+ "tuned": {
+  "s": 0,
+  "alpha": 0.3
+ },
+ "main": [
+  {
+   "policy": "1. One patient per slot (no overbooking)",
+   "booked": 16.0,
+   "arrived": 11.8844,
+   "p_arrivals_over_16": 0.0,
+   "utilisation": 0.6391784677107089,
+   "idle_slots": 5.773144516628659,
+   "mean_wait": 1.6969020102631225,
+   "p95_max_wait": 29.76960298783001,
+   "overtime": 1.7681379508527677,
+   "p_overtime": 0.1616,
+   "p95_overtime": 12.26772493341237,
+   "cost": 1187.7779465129097,
+   "cost_vs_P1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "util_gain_pp_vs_P1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "meets_caps": true
+  },
+  {
+   "policy": "2. Flat 20% overbook (every 4th slot)",
+   "booked": 20.0,
+   "arrived": 14.8446,
+   "p_arrivals_over_16": 0.2002,
+   "utilisation": 0.7883609375733431,
+   "idle_slots": 3.386224998826511,
+   "mean_wait": 7.667555888231416,
+   "p95_max_wait": 57.32632093604159,
+   "overtime": 5.293734959066839,
+   "p_overtime": 0.2948,
+   "p95_overtime": 32.91282080068034,
+   "cost": 912.2507038759388,
+   "cost_vs_P1": [
+    -275.52724263697064,
+    -284.940494338965,
+    -266.1139909349763
+   ],
+   "util_gain_pp_vs_P1": [
+    14.918246986263423,
+    14.748908267358324,
+    15.087585705168522
+   ],
+   "meets_caps": true
+  },
+  {
+   "policy": "3. Expected-value rule, SMOTE probabilities",
+   "booked": 24.029,
+   "arrived": 17.8196,
+   "p_arrivals_over_16": 0.7292,
+   "utilisation": 0.8898789009423148,
+   "idle_slots": 1.7619375849229608,
+   "mean_wait": 17.976405564525326,
+   "p95_max_wait": 101.13716172383124,
+   "overtime": 24.627573040278115,
+   "p_overtime": 0.692,
+   "p95_overtime": 84.18513902500311,
+   "cost": 1187.863625233412,
+   "cost_vs_P1": [
+    0.08567872050246805,
+    -25.284634061921334,
+    25.45599150292627
+   ],
+   "util_gain_pp_vs_P1": [
+    25.07004332316061,
+    24.826279931918627,
+    25.3138067144026
+   ],
+   "meets_caps": false
+  },
+  {
+   "policy": "4. Expected-value rule, calibrated, random placement",
+   "booked": 22.0774,
+   "arrived": 16.3704,
+   "p_arrivals_over_16": 0.4874,
+   "utilisation": 0.8411589459707557,
+   "idle_slots": 2.5414568644679094,
+   "mean_wait": 12.432949887579497,
+   "p95_max_wait": 80.10401909092018,
+   "overtime": 14.954241474791381,
+   "p_overtime": 0.5618,
+   "p95_overtime": 60.81559386022994,
+   "cost": 1023.2514393745906,
+   "cost_vs_P1": [
+    -164.52650713831883,
+    -181.96448068839692,
+    -147.08853358824075
+   ],
+   "util_gain_pp_vs_P1": [
+    20.198047826004682,
+    19.98886559134279,
+    20.407230060666574
+   ],
+   "meets_caps": false
+  },
+  {
+   "policy": "5. Proposed Poisson-binomial rule",
+   "booked": 20.273,
+   "arrived": 15.0414,
+   "p_arrivals_over_16": 0.2322,
+   "utilisation": 0.7978332017102261,
+   "idle_slots": 3.2346687726363825,
+   "mean_wait": 8.09756057990724,
+   "p95_max_wait": 61.64165338070148,
+   "overtime": 5.681751609478413,
+   "p_overtime": 0.3014,
+   "p95_overtime": 35.03478891460113,
+   "cost": 900.2147996559888,
+   "cost_vs_P1": [
+    -287.5631468569207,
+    -298.55613696581855,
+    -276.57015674802284
+   ],
+   "util_gain_pp_vs_P1": [
+    15.86547339995173,
+    15.695786533879636,
+    16.035160266023823
+   ],
+   "meets_caps": true
+  },
+  {
+   "policy": "6. Proposed rule fed UNCALIBRATED probabilities (extra check)",
+   "booked": 21.5152,
+   "arrived": 15.9516,
+   "p_arrivals_over_16": 0.406,
+   "utilisation": 0.8378901198273656,
+   "idle_slots": 2.593758082762151,
+   "mean_wait": 11.502746304718963,
+   "p95_max_wait": 73.52353462978195,
+   "overtime": 8.768044541139904,
+   "p_overtime": 0.3786,
+   "p95_overtime": 47.941675909997414,
+   "cost": 912.4976509076707,
+   "cost_vs_P1": [
+    -275.2802956052388,
+    -291.0270622380912,
+    -259.53352897238636
+   ],
+   "util_gain_pp_vs_P1": [
+    19.871165211665677,
+    19.67013283450374,
+    20.072197588827613
+   ],
+   "meets_caps": false
+  }
+ ],
+ "all_show": {
+  "pb_predicted_p_all_show": 0.0025410391797458247,
+  "observed_share_days_all_booked_showed": 0.002,
+  "pb_predicted_p_over_16_plus_s": 0.23241483988400613,
+  "observed_share_arrivals_over_16_plus_s": 0.2322,
+  "n_days_over": 1161,
+  "over_days_mean_overtime": 13.045307558746313,
+  "over_days_mean_wait": 13.846228006580588,
+  "stress": {
+   "1. One patient per slot (no overbooking)": {
+    "booked": 16.0,
+    "mean_wait": 3.9152542445904523,
+    "overtime": 5.155406796952861,
+    "p95_overtime": 29.04410407643914,
+    "p95_max_wait": 43.44220654307669
+   },
+   "2. Flat 20% overbook (every 4th slot)": {
+    "booked": 20.0,
+    "mean_wait": 23.666934365186016,
+    "overtime": 32.71799505055041,
+    "p95_overtime": 89.316444010963,
+    "p95_max_wait": 99.6230076773445
+   },
+   "3. Expected-value rule, SMOTE probabilities": {
+    "booked": 24.029,
+    "mean_wait": 52.087369025299864,
+    "overtime": 99.0177454404591,
+    "p95_overtime": 170.61775332829887,
+    "p95_max_wait": 175.0019427659145
+   },
+   "4. Expected-value rule, calibrated, random placement": {
+    "booked": 22.0774,
+    "mean_wait": 36.883090339950726,
+    "overtime": 67.23348947245758,
+    "p95_overtime": 130.5299476371325,
+    "p95_max_wait": 137.22434431990942
+   },
+   "5. Proposed Poisson-binomial rule": {
+    "booked": 20.273,
+    "mean_wait": 27.67385197879003,
+    "overtime": 36.18461210271346,
+    "p95_overtime": 94.91348689838547,
+    "p95_max_wait": 109.27183820364304
+   },
+   "6. Proposed rule fed UNCALIBRATED probabilities (extra check)": {
+    "booked": 21.5152,
+    "mean_wait": 39.27849565919842,
+    "overtime": 55.09891630829314,
+    "p95_overtime": 122.49077574416835,
+    "p95_max_wait": 135.67508797070738
+   }
+  }
+ },
+ "pb_check": {
+  "pred_mean_arrivals": 15.035217593008786,
+  "actual_mean_arrivals": 15.0414
+ },
+ "arrivals_hist": {
+  "6": 0.0002,
+  "7": 0.0004,
+  "8": 0.0004,
+  "9": 0.003,
+  "10": 0.0086,
+  "11": 0.0274,
+  "12": 0.0582,
+  "13": 0.1106,
+  "14": 0.175,
+  "15": 0.1956,
+  "16": 0.1884,
+  "17": 0.1316,
+  "18": 0.0686,
+  "19": 0.0274,
+  "20": 0.004,
+  "21": 0.0006
+ },
+ "booked_dist": {
+  "19": 0.0268,
+  "20": 0.682,
+  "21": 0.2826,
+  "22": 0.0086
+ },
+ "sweep": [
+  {
+   "ratio": 1.0,
+   "tuned_s": 0,
+   "tuned_alpha": 0.02,
+   "1": 229.43595675255204,
+   "2": 350.13735407073796,
+   "3": 895.3819861362005,
+   "4": 601.3695998729175,
+   "5": 246.44540720118488
+  },
+  {
+   "ratio": 3.0,
+   "tuned_s": 0,
+   "tuned_alpha": 0.1,
+   "1": 575.8246277502716,
+   "2": 553.3108540003286,
+   "3": 1001.0982412315782,
+   "4": 753.8570117409922,
+   "5": 535.584144730419
+  },
+  {
+   "ratio": 6.53,
+   "tuned_s": 0,
+   "tuned_alpha": 0.3,
+   "1": 1187.7779465129097,
+   "2": 912.2507038759388,
+   "3": 1187.863625233412,
+   "4": 1023.2514393745906,
+   "5": 900.2147996559888
+  },
+  {
+   "ratio": 10.0,
+   "tuned_s": 3,
+   "tuned_alpha": 0.02,
+   "1": 1788.1849762422896,
+   "2": 1264.418103753896,
+   "3": 1371.1051340653999,
+   "4": 1287.5629532792532,
+   "5": 1201.7987766175463
+  },
+  {
+   "ratio": 15.0,
+   "tuned_s": 3,
+   "tuned_alpha": 0.02,
+   "1": 2654.156653736589,
+   "2": 1772.3518535778724,
+   "3": 1635.395771803844,
+   "4": 1668.7814829494394,
+   "5": 1646.7517030223576
+  }
+ ],
+ "sensitivity": [
+  {
+   "service": "hangu_scaled",
+   "policy": "1. One patient per slot (no overbooking)",
+   "utilisation": 0.6391784677107089,
+   "mean_wait": 1.6969020102631225,
+   "overtime": 1.7681379508527677,
+   "cost": 1187.7779465129097
+  },
+  {
+   "service": "hangu_scaled",
+   "policy": "2. Flat 20% overbook (every 4th slot)",
+   "utilisation": 0.7883609375733431,
+   "mean_wait": 7.667555888231416,
+   "overtime": 5.293734959066839,
+   "cost": 912.2507038759388
+  },
+  {
+   "service": "hangu_scaled",
+   "policy": "3. Expected-value rule, SMOTE probabilities",
+   "utilisation": 0.8898789009423148,
+   "mean_wait": 17.976405564525326,
+   "overtime": 24.627573040278115,
+   "cost": 1187.863625233412
+  },
+  {
+   "service": "hangu_scaled",
+   "policy": "4. Expected-value rule, calibrated, random placement",
+   "utilisation": 0.8411589459707557,
+   "mean_wait": 12.432949887579497,
+   "overtime": 14.954241474791381,
+   "cost": 1023.2514393745906
+  },
+  {
+   "service": "hangu_scaled",
+   "policy": "5. Proposed Poisson-binomial rule",
+   "utilisation": 0.7978332017102261,
+   "mean_wait": 8.09756057990724,
+   "overtime": 5.681751609478413,
+   "cost": 900.2147996559888
+  },
+  {
+   "service": "lognormal",
+   "policy": "1. One patient per slot (no overbooking)",
+   "utilisation": 0.6368660377045786,
+   "mean_wait": 1.6568797569246765,
+   "overtime": 1.8639153579502596,
+   "cost": 1195.597939957626
+  },
+  {
+   "service": "lognormal",
+   "policy": "2. Flat 20% overbook (every 4th slot)",
+   "utilisation": 0.786555401756862,
+   "mean_wait": 7.621608756635377,
+   "overtime": 5.55857652065531,
+   "cost": 920.1747305884587
+  },
+  {
+   "service": "lognormal",
+   "policy": "3. Expected-value rule, SMOTE probabilities",
+   "utilisation": 0.888803782469494,
+   "mean_wait": 17.801277025435102,
+   "overtime": 24.876544570158597,
+   "cost": 1189.3755573327649
+  },
+  {
+   "service": "lognormal",
+   "policy": "4. Expected-value rule, calibrated, random placement",
+   "utilisation": 0.8394842364146052,
+   "mean_wait": 12.23319127586172,
+   "overtime": 15.15116769481299,
+   "cost": 1025.6268414687681
+  },
+  {
+   "service": "lognormal",
+   "policy": "5. Proposed Poisson-binomial rule",
+   "utilisation": 0.7963300611738925,
+   "mean_wait": 8.141934143164887,
+   "overtime": 5.989321476507296,
+   "cost": 909.8795224179808
+  },
+  {
+   "service": "hangu_raw",
+   "policy": "1. One patient per slot (no overbooking)",
+   "utilisation": 0.4944134373478779,
+   "mean_wait": 0.3361336459836135,
+   "overtime": 0.2536367153457283,
+   "cost": 1595.2400402461287
+  },
+  {
+   "service": "hangu_raw",
+   "policy": "2. Flat 20% overbook (every 4th slot)",
+   "utilisation": 0.6169662012767007,
+   "mean_wait": 2.0509198757553904,
+   "overtime": 0.4133355914557833,
+   "cost": 1252.9376537721246
+  },
+  {
+   "service": "hangu_raw",
+   "policy": "3. Expected-value rule, SMOTE probabilities",
+   "utilisation": 0.7327283053183562,
+   "mean_wait": 4.4920126857050935,
+   "overtime": 3.1728089647927016,
+   "cost": 1004.8731301853737
+  },
+  {
+   "service": "hangu_raw",
+   "policy": "4. Expected-value rule, calibrated, random placement",
+   "utilisation": 0.6760354070597404,
+   "mean_wait": 3.0926755230951306,
+   "overtime": 1.909123074216363,
+   "cost": 1119.959575726549
+  },
+  {
+   "service": "hangu_raw",
+   "policy": "5. Proposed Poisson-binomial rule",
+   "utilisation": 0.6253411591648048,
+   "mean_wait": 1.900308672180982,
+   "overtime": 0.3596390672624384,
+   "cost": 1223.0917734405443
+  }
+ ]
+}

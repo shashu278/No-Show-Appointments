@@ -1,0 +1,14 @@
+# Library versions used for this project (Python 3.13).
+# Other versions run fine but can move results in the last decimal place.
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+lightgbm==4.7.0
+xgboost==3.4.1
+catboost==1.2.10
+imbalanced-learn==0.14.2
+statsmodels==0.15.0
+matplotlib==3.11.2
+# to open and run the notebooks
+notebook
+ipykernel

@@ -1,0 +1,856 @@
+{
+ "dr_learner_coef": {
+  "const": [
+   0.045589809182991,
+   -0.009058405063582055,
+   0.10023802342956406
+  ],
+  "log_lead_": [
+   -0.01097886016165091,
+   -0.03173663371979546,
+   0.009778913396493642
+  ],
+  "mu0": [
+   -0.21382711010157557,
+   -0.32097164022694347,
+   -0.10668257997620767
+  ]
+ },
+ "cells": [
+  {
+   "band": "3-6",
+   "risk": "Low",
+   "n": 5874,
+   "aipw_pp": [
+    -0.1,
+    -3.43,
+    3.23
+   ],
+   "dr_learner_pp": -1.15
+  },
+  {
+   "band": "3-6",
+   "risk": "Medium",
+   "n": 3534,
+   "aipw_pp": [
+    -3.99,
+    -9.18,
+    1.21
+   ],
+   "dr_learner_pp": -3.86
+  },
+  {
+   "band": "3-6",
+   "risk": "High",
+   "n": 1402,
+   "aipw_pp": [
+    -1.68,
+    -10.78,
+    7.42
+   ],
+   "dr_learner_pp": -6.84
+  },
+  {
+   "band": "7-21",
+   "risk": "Low",
+   "n": 5755,
+   "aipw_pp": [
+    -1.63,
+    -5.16,
+    1.89
+   ],
+   "dr_learner_pp": -2.1
+  },
+  {
+   "band": "7-21",
+   "risk": "Medium",
+   "n": 6333,
+   "aipw_pp": [
+    -6.75,
+    -10.39,
+    -3.1
+   ],
+   "dr_learner_pp": -4.96
+  },
+  {
+   "band": "7-21",
+   "risk": "High",
+   "n": 6374,
+   "aipw_pp": [
+    -10.06,
+    -14.09,
+    -6.03
+   ],
+   "dr_learner_pp": -8.57
+  },
+  {
+   "band": "22-30",
+   "risk": "Low",
+   "n": 1424,
+   "aipw_pp": [
+    -8.69,
+    -16.21,
+    -1.16
+   ],
+   "dr_learner_pp": -3.18
+  },
+  {
+   "band": "22-30",
+   "risk": "Medium",
+   "n": 2064,
+   "aipw_pp": [
+    -5.23,
+    -11.59,
+    1.14
+   ],
+   "dr_learner_pp": -5.76
+  },
+  {
+   "band": "22-30",
+   "risk": "High",
+   "n": 3004,
+   "aipw_pp": [
+    -9.09,
+    -14.42,
+    -3.76
+   ],
+   "dr_learner_pp": -9.66
+  },
+  {
+   "band": "31+",
+   "risk": "Low",
+   "n": 1426,
+   "aipw_pp": [
+    -0.02,
+    -7.54,
+    7.5
+   ],
+   "dr_learner_pp": -3.91
+  },
+  {
+   "band": "31+",
+   "risk": "Medium",
+   "n": 2547,
+   "aipw_pp": [
+    -4.68,
+    -11.32,
+    1.96
+   ],
+   "dr_learner_pp": -6.36
+  },
+  {
+   "band": "31+",
+   "risk": "High",
+   "n": 3699,
+   "aipw_pp": [
+    -9.91,
+    -15.26,
+    -4.57
+   ],
+   "dr_learner_pp": -10.16
+  }
+ ],
+ "targeting_heldout": {
+  "Uplift (largest predicted reduction)": {
+   "prevented_per_100_sms": 7.02,
+   "ci": [
+    4.9,
+    9.14
+   ]
+  },
+  "Risk (highest no-SMS risk)": {
+   "prevented_per_100_sms": 8.22,
+   "ci": [
+    6.1,
+    10.33
+   ]
+  },
+  "Random": {
+   "prevented_per_100_sms": 5.52,
+   "ci": [
+    3.54,
+    7.5
+   ]
+  },
+  "Everyone eligible (100%)": {
+   "prevented_per_100_sms": 5.35,
+   "ci": [
+    3.9,
+    6.8
+   ]
+  }
+ },
+ "tau_hat_summary": {
+  "mean_pp": -5.363675826876376,
+  "p10_pp": -9.855447933346644,
+  "p90_pp": -1.2093457193485233
+ },
+ "policies": [
+  {
+   "effect": "AIPW effect",
+   "policy": "1. No reminders + flat 20%",
+   "tuned": "None",
+   "sms_per_session": 0.0,
+   "noshow_rate_queue": 0.2906646614172961,
+   "noshow_rate_booked": 0.28913,
+   "booked": 20.0,
+   "arrived": 14.2174,
+   "utilisation": 0.7573864622682562,
+   "mean_wait": 6.804010286103787,
+   "overtime": 4.442615235545709,
+   "p95_overtime": 28.14949858790049,
+   "cost": 971.2455020517485,
+   "meets_caps": true,
+   "vs_policy1": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "effect": "AIPW effect",
+   "policy": "2. Current SMS practice + flat 20%",
+   "tuned": "None",
+   "sms_per_session": 20.9062,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25672,
+   "booked": 20.0,
+   "arrived": 14.8656,
+   "utilisation": 0.7888704510070201,
+   "mean_wait": 7.733392710982316,
+   "overtime": 5.5412243716242,
+   "p95_overtime": 32.54449879381381,
+   "cost": 917.0458579314288,
+   "meets_caps": true,
+   "vs_policy1": [
+    -54.19964412031991,
+    -58.817715955981015,
+    -49.581572284658805
+   ]
+  },
+  {
+   "effect": "AIPW effect",
+   "policy": "3. Current SMS practice + PB rule",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 20.9062,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25698684489300644,
+   "booked": 20.7676,
+   "arrived": 15.4306,
+   "utilisation": 0.815737185535167,
+   "mean_wait": 9.329989863147146,
+   "overtime": 6.958490325739361,
+   "p95_overtime": 39.278294746821985,
+   "cost": 897.1343163235024,
+   "meets_caps": true,
+   "vs_policy1": [
+    -74.11118572824607,
+    -84.04778554517546,
+    -64.17458591131668
+   ]
+  },
+  {
+   "effect": "AIPW effect",
+   "policy": "4. Remind all eligible + flat 20%",
+   "tuned": "None",
+   "sms_per_session": 25.7058,
+   "noshow_rate_queue": 0.25090415721329784,
+   "noshow_rate_booked": 0.2495,
+   "booked": 20.0,
+   "arrived": 15.01,
+   "utilisation": 0.7955963498403562,
+   "mean_wait": 7.977669918329845,
+   "overtime": 5.841988609151034,
+   "p95_overtime": 33.73363833122724,
+   "cost": 907.7896076663596,
+   "meets_caps": true,
+   "vs_policy1": [
+    -63.45589438538888,
+    -68.69245791762637,
+    -58.21933085315139
+   ]
+  },
+  {
+   "effect": "AIPW effect",
+   "policy": "5. Remind all eligible + PB rule ignoring reminders",
+   "tuned": "(0, 0.3)",
+   "sms_per_session": 25.7058,
+   "noshow_rate_queue": 0.25090415721329784,
+   "noshow_rate_booked": 0.25014641703349644,
+   "booked": 21.1724,
+   "arrived": 15.8762,
+   "utilisation": 0.8356219426331991,
+   "mean_wait": 10.81176672964985,
+   "overtime": 8.330118965352218,
+   "p95_overtime": 44.714834542628715,
+   "cost": 896.7022831228657,
+   "meets_caps": false,
+   "vs_policy1": [
+    -74.54321892888285,
+    -86.27392566275351,
+    -62.81251219501219
+   ]
+  },
+  {
+   "effect": "AIPW effect",
+   "policy": "6. Remind all eligible + PB rule using reminders (integrated)",
+   "tuned": "(0, 0.3)",
+   "sms_per_session": 25.7058,
+   "noshow_rate_queue": 0.25090415721329784,
+   "noshow_rate_booked": 0.24998756330278882,
+   "booked": 20.1018,
+   "arrived": 15.0766,
+   "utilisation": 0.7994676993087976,
+   "mean_wait": 7.983799998869332,
+   "overtime": 5.798027251496409,
+   "p95_overtime": 33.52841951755309,
+   "cost": 895.9384241590384,
+   "meets_caps": true,
+   "vs_policy1": [
+    -75.3070778927102,
+    -83.83777731305464,
+    -66.77637847236575
+   ]
+  },
+  {
+   "effect": "AIPW effect",
+   "policy": "7. Remind 50%, chosen by uplift + PB rule (integrated)",
+   "tuned": "(2, 0.05)",
+   "sms_per_session": 12.8544,
+   "noshow_rate_queue": 0.2609065823549357,
+   "noshow_rate_booked": 0.25949043081042766,
+   "booked": 20.3152,
+   "arrived": 15.0436,
+   "utilisation": 0.7979569352518634,
+   "mean_wait": 8.120801560422462,
+   "overtime": 5.848419677813083,
+   "p95_overtime": 33.71470941656224,
+   "cost": 903.4706758455657,
+   "meets_caps": true,
+   "vs_policy1": [
+    -67.7748262061829,
+    -76.25085917145098,
+    -59.298793240914804
+   ]
+  },
+  {
+   "effect": "AIPW effect",
+   "policy": "8. Remind 50%, chosen by risk + PB rule (integrated)",
+   "tuned": "(2, 0.05)",
+   "sms_per_session": 12.8544,
+   "noshow_rate_queue": 0.2632871907035014,
+   "noshow_rate_booked": 0.2618876894516094,
+   "booked": 20.3614,
+   "arrived": 15.029,
+   "utilisation": 0.7974565833112827,
+   "mean_wait": 8.214009190416359,
+   "overtime": 5.7487444519970525,
+   "p95_overtime": 34.011560851451414,
+   "cost": 905.4979343643251,
+   "meets_caps": true,
+   "vs_policy1": [
+    -65.74756768742348,
+    -74.20057460430907,
+    -57.2945607705379
+   ]
+  },
+  {
+   "effect": "AIPW effect",
+   "policy": "9. Remind 50%, chosen at random + PB rule (integrated)",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 12.8544,
+   "noshow_rate_queue": 0.2708011329502684,
+   "noshow_rate_booked": 0.2700158032025285,
+   "booked": 21.0084,
+   "arrived": 15.3358,
+   "utilisation": 0.8109306019683649,
+   "mean_wait": 9.17554834122949,
+   "overtime": 6.954056820939768,
+   "p95_overtime": 38.694754018485085,
+   "cost": 906.8605488721635,
+   "meets_caps": true,
+   "vs_policy1": [
+    -64.38495317958498,
+    -74.02816149705038,
+    -54.741744862119596
+   ]
+  },
+  {
+   "effect": "Conservative (x0.78)",
+   "policy": "1. No reminders + flat 20%",
+   "tuned": "None",
+   "sms_per_session": 0.0,
+   "noshow_rate_queue": 0.2835961846520794,
+   "noshow_rate_booked": 0.28209,
+   "booked": 20.0,
+   "arrived": 14.3582,
+   "utilisation": 0.7644687710589902,
+   "mean_wait": 6.9926157258639945,
+   "overtime": 4.671092923843064,
+   "p95_overtime": 29.039895765087508,
+   "cost": 957.8930626121506,
+   "meets_caps": true,
+   "vs_policy1": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "effect": "Conservative (x0.78)",
+   "policy": "2. Current SMS practice + flat 20%",
+   "tuned": "None",
+   "sms_per_session": 20.9062,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25672,
+   "booked": 20.0,
+   "arrived": 14.8656,
+   "utilisation": 0.7888704510070201,
+   "mean_wait": 7.733392710982316,
+   "overtime": 5.5412243716242,
+   "p95_overtime": 32.54449879381381,
+   "cost": 917.0458579314288,
+   "meets_caps": true,
+   "vs_policy1": [
+    -40.847204680721894,
+    -44.91166310261851,
+    -36.78274625882528
+   ]
+  },
+  {
+   "effect": "Conservative (x0.78)",
+   "policy": "3. Current SMS practice + PB rule",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 20.9062,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25698684489300644,
+   "booked": 20.7676,
+   "arrived": 15.4306,
+   "utilisation": 0.815737185535167,
+   "mean_wait": 9.329989863147146,
+   "overtime": 6.958490325739361,
+   "p95_overtime": 39.278294746821985,
+   "cost": 897.1343163235024,
+   "meets_caps": true,
+   "vs_policy1": [
+    -60.75874628864806,
+    -70.47238351389933,
+    -51.0451090633968
+   ]
+  },
+  {
+   "effect": "Conservative (x0.78)",
+   "policy": "4. Remind all eligible + flat 20%",
+   "tuned": "None",
+   "sms_per_session": 25.7058,
+   "noshow_rate_queue": 0.25245664958390135,
+   "noshow_rate_booked": 0.25105,
+   "booked": 20.0,
+   "arrived": 14.979,
+   "utilisation": 0.7941823782616724,
+   "mean_wait": 7.912638533784341,
+   "overtime": 5.764841907765133,
+   "p95_overtime": 33.2432350354902,
+   "cost": 909.2576467118762,
+   "meets_caps": true,
+   "vs_policy1": [
+    -48.63541590027437,
+    -53.18991295754593,
+    -44.080918843002806
+   ]
+  },
+  {
+   "effect": "Conservative (x0.78)",
+   "policy": "5. Remind all eligible + PB rule ignoring reminders",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 25.7058,
+   "noshow_rate_queue": 0.25245664958390135,
+   "noshow_rate_booked": 0.2515901659426504,
+   "booked": 21.2242,
+   "arrived": 15.8844,
+   "utilisation": 0.8362197220941285,
+   "mean_wait": 10.8084640079936,
+   "overtime": 8.303214871892852,
+   "p95_overtime": 45.53454983783937,
+   "cost": 894.4864486624982,
+   "meets_caps": false,
+   "vs_policy1": [
+    -63.40661394965231,
+    -74.7691951955079,
+    -52.04403270379671
+   ]
+  },
+  {
+   "effect": "Conservative (x0.78)",
+   "policy": "6. Remind all eligible + PB rule using reminders (integrated)",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 25.7058,
+   "noshow_rate_queue": 0.25245664958390135,
+   "noshow_rate_booked": 0.25149602029552454,
+   "booked": 20.6548,
+   "arrived": 15.4602,
+   "utilisation": 0.8171680099802812,
+   "mean_wait": 9.267453223394677,
+   "overtime": 6.900345846832668,
+   "p95_overtime": 39.14012351824763,
+   "cost": 890.9965151367682,
+   "meets_caps": true,
+   "vs_policy1": [
+    -66.89654747538243,
+    -76.43283138362652,
+    -57.360263567138354
+   ]
+  },
+  {
+   "effect": "Conservative (x0.78)",
+   "policy": "7. Remind 50%, chosen by uplift + PB rule (integrated)",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 12.8544,
+   "noshow_rate_queue": 0.260290324601371,
+   "noshow_rate_booked": 0.25900476666410394,
+   "booked": 20.8112,
+   "arrived": 15.421,
+   "utilisation": 0.8152687559358718,
+   "mean_wait": 9.403706212024113,
+   "overtime": 6.966555541115618,
+   "p95_overtime": 39.558467043227125,
+   "cost": 899.8900980829418,
+   "meets_caps": true,
+   "vs_policy1": [
+    -58.00296452920882,
+    -67.68710338710879,
+    -48.318825671308836
+   ]
+  },
+  {
+   "effect": "Conservative (x0.78)",
+   "policy": "8. Remind 50%, chosen by risk + PB rule (integrated)",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 12.8544,
+   "noshow_rate_queue": 0.2623005941916499,
+   "noshow_rate_booked": 0.26087665608181354,
+   "booked": 20.8474,
+   "arrived": 15.4088,
+   "utilisation": 0.81515979291281,
+   "mean_wait": 9.438976680300433,
+   "overtime": 6.836170447667248,
+   "p95_overtime": 39.348813798514676,
+   "cost": 898.9582708132563,
+   "meets_caps": true,
+   "vs_policy1": [
+    -58.9347917988942,
+    -68.36452999667537,
+    -49.50505360111303
+   ]
+  },
+  {
+   "effect": "Conservative (x0.78)",
+   "policy": "9. Remind 50%, chosen at random + PB rule (integrated)",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 12.8544,
+   "noshow_rate_queue": 0.2680395146937905,
+   "noshow_rate_booked": 0.26707955987746806,
+   "booked": 20.9578,
+   "arrived": 15.3604,
+   "utilisation": 0.8123662514591504,
+   "mean_wait": 9.270184999155878,
+   "overtime": 6.952463007111103,
+   "p95_overtime": 38.99771426267131,
+   "cost": 904.8539861201884,
+   "meets_caps": true,
+   "vs_policy1": [
+    -53.03907649196205,
+    -62.46188424254758,
+    -43.616268741376516
+   ]
+  },
+  {
+   "effect": "Zero effect",
+   "policy": "1. No reminders + flat 20%",
+   "tuned": "None",
+   "sms_per_session": 0.0,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25672,
+   "booked": 20.0,
+   "arrived": 14.8656,
+   "utilisation": 0.7888704510070201,
+   "mean_wait": 7.733392710982316,
+   "overtime": 5.5412243716242,
+   "p95_overtime": 32.54449879381381,
+   "cost": 916.0005479314286,
+   "meets_caps": true,
+   "vs_policy1": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "effect": "Zero effect",
+   "policy": "2. Current SMS practice + flat 20%",
+   "tuned": "None",
+   "sms_per_session": 20.9062,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25672,
+   "booked": 20.0,
+   "arrived": 14.8656,
+   "utilisation": 0.7888704510070201,
+   "mean_wait": 7.733392710982316,
+   "overtime": 5.5412243716242,
+   "p95_overtime": 32.54449879381381,
+   "cost": 917.0458579314288,
+   "meets_caps": true,
+   "vs_policy1": [
+    1.04531,
+    1.0400745146377968,
+    1.0505454853622032
+   ]
+  },
+  {
+   "effect": "Zero effect",
+   "policy": "3. Current SMS practice + PB rule",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 20.9062,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25698684489300644,
+   "booked": 20.7676,
+   "arrived": 15.4306,
+   "utilisation": 0.815737185535167,
+   "mean_wait": 9.329989863147146,
+   "overtime": 6.958490325739361,
+   "p95_overtime": 39.278294746821985,
+   "cost": 897.1343163235024,
+   "meets_caps": true,
+   "vs_policy1": [
+    -18.866231607926167,
+    -27.508936491698346,
+    -10.223526724153988
+   ]
+  },
+  {
+   "effect": "Zero effect",
+   "policy": "4. Remind all eligible + flat 20%",
+   "tuned": "None",
+   "sms_per_session": 25.7058,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25672,
+   "booked": 20.0,
+   "arrived": 14.8656,
+   "utilisation": 0.7888704510070201,
+   "mean_wait": 7.733392710982316,
+   "overtime": 5.5412243716242,
+   "p95_overtime": 32.54449879381381,
+   "cost": 917.2858379314287,
+   "meets_caps": true,
+   "vs_policy1": [
+    1.2852899999999978,
+    1.2795485248693697,
+    1.291031475130626
+   ]
+  },
+  {
+   "effect": "Zero effect",
+   "policy": "5. Remind all eligible + PB rule ignoring reminders",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 25.7058,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25698684489300644,
+   "booked": 20.7676,
+   "arrived": 15.4306,
+   "utilisation": 0.815737185535167,
+   "mean_wait": 9.329989863147146,
+   "overtime": 6.958490325739361,
+   "p95_overtime": 39.278294746821985,
+   "cost": 897.3742963235024,
+   "meets_caps": true,
+   "vs_policy1": [
+    -18.626251607926168,
+    -27.268838993550474,
+    -9.98366422230186
+   ]
+  },
+  {
+   "effect": "Zero effect",
+   "policy": "6. Remind all eligible + PB rule using reminders (integrated)",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 25.7058,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25698684489300644,
+   "booked": 20.7676,
+   "arrived": 15.4306,
+   "utilisation": 0.815737185535167,
+   "mean_wait": 9.329989863147146,
+   "overtime": 6.958490325739361,
+   "p95_overtime": 39.278294746821985,
+   "cost": 897.3742963235024,
+   "meets_caps": true,
+   "vs_policy1": [
+    -18.626251607926168,
+    -27.268838993550474,
+    -9.98366422230186
+   ]
+  },
+  {
+   "effect": "Zero effect",
+   "policy": "7. Remind 50%, chosen by uplift + PB rule (integrated)",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 12.8544,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25698684489300644,
+   "booked": 20.7676,
+   "arrived": 15.4306,
+   "utilisation": 0.815737185535167,
+   "mean_wait": 9.329989863147146,
+   "overtime": 6.958490325739361,
+   "p95_overtime": 39.278294746821985,
+   "cost": 896.7317263235025,
+   "meets_caps": true,
+   "vs_policy1": [
+    -19.268821607926174,
+    -27.911480093321398,
+    -10.62616312253095
+   ]
+  },
+  {
+   "effect": "Zero effect",
+   "policy": "8. Remind 50%, chosen by risk + PB rule (integrated)",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 12.8544,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25698684489300644,
+   "booked": 20.7676,
+   "arrived": 15.4306,
+   "utilisation": 0.815737185535167,
+   "mean_wait": 9.329989863147146,
+   "overtime": 6.958490325739361,
+   "p95_overtime": 39.278294746821985,
+   "cost": 896.7317263235025,
+   "meets_caps": true,
+   "vs_policy1": [
+    -19.268821607926174,
+    -27.911480093321398,
+    -10.62616312253095
+   ]
+  },
+  {
+   "effect": "Zero effect",
+   "policy": "9. Remind 50%, chosen at random + PB rule (integrated)",
+   "tuned": "(3, 0.02)",
+   "sms_per_session": 12.8544,
+   "noshow_rate_queue": 0.2580643590949607,
+   "noshow_rate_booked": 0.25698684489300644,
+   "booked": 20.7676,
+   "arrived": 15.4306,
+   "utilisation": 0.815737185535167,
+   "mean_wait": 9.329989863147146,
+   "overtime": 6.958490325739361,
+   "p95_overtime": 39.278294746821985,
+   "cost": 896.7317263235025,
+   "meets_caps": true,
+   "vs_policy1": [
+    -19.268821607926174,
+    -27.911480093321398,
+    -10.62616312253095
+   ]
+  }
+ ],
+ "comparisons": {
+  "AIPW effect": {
+   "6 vs 5 (using reminders in scheduling)": [
+    -0.7638589638273444,
+    -8.93469140510769,
+    7.406973477453002
+   ],
+   "6 vs 4 (integrated vs remind-all + flat)": [
+    -11.851183507321315,
+    -19.249136453485185,
+    -4.453230561157442
+   ],
+   "6 vs 2 (integrated vs current practice)": [
+    -21.10743377239029,
+    -28.71091922875325,
+    -13.50394831602733
+   ],
+   "3 vs 2 (PB vs flat at current SMS)": [
+    -19.911541607926168,
+    -28.554276847929472,
+    -11.268806367922862
+   ],
+   "7 vs 8 (uplift vs risk targeting)": [
+    -2.0272585187594108,
+    -6.9894963901359315,
+    2.9349793526171095
+   ],
+   "7 vs 9 (uplift vs random targeting)": [
+    -3.3898730265979014,
+    -10.88267340844449,
+    4.102927355248687
+   ]
+  },
+  "Conservative (x0.78)": {
+   "6 vs 5 (using reminders in scheduling)": [
+    -3.489933525730118,
+    -10.461167239592907,
+    3.481300188132672
+   ],
+   "6 vs 4 (integrated vs remind-all + flat)": [
+    -18.261131575108063,
+    -26.560447840741126,
+    -9.961815309475
+   ],
+   "6 vs 2 (integrated vs current practice)": [
+    -26.049342794660532,
+    -34.570574672767314,
+    -17.52811091655375
+   ],
+   "3 vs 2 (PB vs flat at current SMS)": [
+    -19.911541607926168,
+    -28.554276847929472,
+    -11.268806367922862
+   ],
+   "7 vs 8 (uplift vs risk targeting)": [
+    0.9318272696853892,
+    -4.042193210231785,
+    5.905847749602563
+   ],
+   "7 vs 9 (uplift vs random targeting)": [
+    -4.963888037246758,
+    -11.599357151964089,
+    1.6715810774705728
+   ]
+  },
+  "Zero effect": {
+   "6 vs 5 (using reminders in scheduling)": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "6 vs 4 (integrated vs remind-all + flat)": [
+    -19.911541607926168,
+    -28.554276847929472,
+    -11.268806367922862
+   ],
+   "6 vs 2 (integrated vs current practice)": [
+    -19.671561607926172,
+    -28.314179582800037,
+    -11.02894363305231
+   ],
+   "3 vs 2 (PB vs flat at current SMS)": [
+    -19.911541607926168,
+    -28.554276847929472,
+    -11.268806367922862
+   ],
+   "7 vs 8 (uplift vs risk targeting)": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "7 vs 9 (uplift vs random targeting)": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "sms_cost_assumed": 0.05
+}

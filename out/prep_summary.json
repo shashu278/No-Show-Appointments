@@ -1,0 +1,22 @@
+{
+ "raw_rows":110527.0,
+ "booked_after_appointment":5.0,
+ "age_below_0_or_above_110":6.0,
+ "clean_rows":110516.0,
+ "clean_patients":62296.0,
+ "booking_order_leak_share":0.3515,
+ "walkin_n":38561.0,
+ "walkin_rate":0.0465,
+ "advance_n":71955.0,
+ "advance_rate":0.2852,
+ "adv_train_n":46384.0,
+ "adv_train_rate":0.2971,
+ "adv_train_days":18.0,
+ "adv_calib_n":8226.0,
+ "adv_calib_rate":0.2711,
+ "adv_calib_days":3.0,
+ "adv_test_n":17345.0,
+ "adv_test_rate":0.26,
+ "adv_test_days":6.0,
+ "adv_train_no_history_share":0.6823
+}

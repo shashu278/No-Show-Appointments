@@ -1,0 +1,561 @@
+{
+ "base_aipw_pp": [
+  -5.35,
+  -6.8,
+  -3.9
+ ],
+ "repeated_crossfit": {
+  "n": 20,
+  "mean": -5.194672889304942,
+  "sd": 0.15564137851666796,
+  "min": -5.451809757838793,
+  "max": -4.944762847468763,
+  "all_ci_exclude_zero": true,
+  "estimates": [
+   -5.11,
+   -5.14,
+   -4.94,
+   -5.16,
+   -5.02,
+   -5.34,
+   -5.24,
+   -5.09,
+   -5.33,
+   -5.05,
+   -5.07,
+   -5.2,
+   -5.42,
+   -5.18,
+   -5.45,
+   -5.32,
+   -5.08,
+   -4.98,
+   -5.38,
+   -5.39
+  ]
+ },
+ "by_week": [
+  {
+   "week": "29 Apr-6 May",
+   "n": 12561,
+   "aipw_pp": [
+    -5.57,
+    -8.21,
+    -2.93
+   ]
+  },
+  {
+   "week": "10-14 May",
+   "n": 6669,
+   "aipw_pp": [
+    -4.51,
+    -8.05,
+    -0.97
+   ]
+  },
+  {
+   "week": "24 May-3 Jun",
+   "n": 16338,
+   "aipw_pp": [
+    -5.32,
+    -7.67,
+    -2.98
+   ]
+  },
+  {
+   "week": "6-8 Jun",
+   "n": 7868,
+   "aipw_pp": [
+    -5.76,
+    -9.09,
+    -2.44
+   ]
+  }
+ ],
+ "tipping": {
+  "estimate": -5.349460052703924,
+  "ci_upper": -3.8974403739673007,
+  "needed_gamma_x_delta_to_zero": 5.35,
+  "needed_for_ci_to_include_zero": 3.9,
+  "grid": [
+   {
+    "delta": 0.1,
+    "gamma": 2,
+    "corrected": -5.15,
+    "corrected_ci_upper": -3.7
+   },
+   {
+    "delta": 0.1,
+    "gamma": 4,
+    "corrected": -4.95,
+    "corrected_ci_upper": -3.5
+   },
+   {
+    "delta": 0.1,
+    "gamma": 6,
+    "corrected": -4.75,
+    "corrected_ci_upper": -3.3
+   },
+   {
+    "delta": 0.1,
+    "gamma": 8,
+    "corrected": -4.55,
+    "corrected_ci_upper": -3.1
+   },
+   {
+    "delta": 0.1,
+    "gamma": 10,
+    "corrected": -4.35,
+    "corrected_ci_upper": -2.9
+   },
+   {
+    "delta": 0.1,
+    "gamma": 15,
+    "corrected": -3.85,
+    "corrected_ci_upper": -2.4
+   },
+   {
+    "delta": 0.1,
+    "gamma": 20,
+    "corrected": -3.35,
+    "corrected_ci_upper": -1.9
+   },
+   {
+    "delta": 0.2,
+    "gamma": 2,
+    "corrected": -4.95,
+    "corrected_ci_upper": -3.5
+   },
+   {
+    "delta": 0.2,
+    "gamma": 4,
+    "corrected": -4.55,
+    "corrected_ci_upper": -3.1
+   },
+   {
+    "delta": 0.2,
+    "gamma": 6,
+    "corrected": -4.15,
+    "corrected_ci_upper": -2.7
+   },
+   {
+    "delta": 0.2,
+    "gamma": 8,
+    "corrected": -3.75,
+    "corrected_ci_upper": -2.3
+   },
+   {
+    "delta": 0.2,
+    "gamma": 10,
+    "corrected": -3.35,
+    "corrected_ci_upper": -1.9
+   },
+   {
+    "delta": 0.2,
+    "gamma": 15,
+    "corrected": -2.35,
+    "corrected_ci_upper": -0.9
+   },
+   {
+    "delta": 0.2,
+    "gamma": 20,
+    "corrected": -1.35,
+    "corrected_ci_upper": 0.1
+   },
+   {
+    "delta": 0.3,
+    "gamma": 2,
+    "corrected": -4.75,
+    "corrected_ci_upper": -3.3
+   },
+   {
+    "delta": 0.3,
+    "gamma": 4,
+    "corrected": -4.15,
+    "corrected_ci_upper": -2.7
+   },
+   {
+    "delta": 0.3,
+    "gamma": 6,
+    "corrected": -3.55,
+    "corrected_ci_upper": -2.1
+   },
+   {
+    "delta": 0.3,
+    "gamma": 8,
+    "corrected": -2.95,
+    "corrected_ci_upper": -1.5
+   },
+   {
+    "delta": 0.3,
+    "gamma": 10,
+    "corrected": -2.35,
+    "corrected_ci_upper": -0.9
+   },
+   {
+    "delta": 0.3,
+    "gamma": 15,
+    "corrected": -0.85,
+    "corrected_ci_upper": 0.6
+   },
+   {
+    "delta": 0.3,
+    "gamma": 20,
+    "corrected": 0.65,
+    "corrected_ci_upper": 2.1
+   },
+   {
+    "delta": 0.5,
+    "gamma": 2,
+    "corrected": -4.35,
+    "corrected_ci_upper": -2.9
+   },
+   {
+    "delta": 0.5,
+    "gamma": 4,
+    "corrected": -3.35,
+    "corrected_ci_upper": -1.9
+   },
+   {
+    "delta": 0.5,
+    "gamma": 6,
+    "corrected": -2.35,
+    "corrected_ci_upper": -0.9
+   },
+   {
+    "delta": 0.5,
+    "gamma": 8,
+    "corrected": -1.35,
+    "corrected_ci_upper": 0.1
+   },
+   {
+    "delta": 0.5,
+    "gamma": 10,
+    "corrected": -0.35,
+    "corrected_ci_upper": 1.1
+   },
+   {
+    "delta": 0.5,
+    "gamma": 15,
+    "corrected": 2.15,
+    "corrected_ci_upper": 3.6
+   },
+   {
+    "delta": 0.5,
+    "gamma": 20,
+    "corrected": 4.65,
+    "corrected_ci_upper": 6.1
+   },
+   {
+    "delta": 0.75,
+    "gamma": 2,
+    "corrected": -3.85,
+    "corrected_ci_upper": -2.4
+   },
+   {
+    "delta": 0.75,
+    "gamma": 4,
+    "corrected": -2.35,
+    "corrected_ci_upper": -0.9
+   },
+   {
+    "delta": 0.75,
+    "gamma": 6,
+    "corrected": -0.85,
+    "corrected_ci_upper": 0.6
+   },
+   {
+    "delta": 0.75,
+    "gamma": 8,
+    "corrected": 0.65,
+    "corrected_ci_upper": 2.1
+   },
+   {
+    "delta": 0.75,
+    "gamma": 10,
+    "corrected": 2.15,
+    "corrected_ci_upper": 3.6
+   },
+   {
+    "delta": 0.75,
+    "gamma": 15,
+    "corrected": 5.9,
+    "corrected_ci_upper": 7.35
+   },
+   {
+    "delta": 0.75,
+    "gamma": 20,
+    "corrected": 9.65,
+    "corrected_ci_upper": 11.1
+   },
+   {
+    "delta": 1.0,
+    "gamma": 2,
+    "corrected": -3.35,
+    "corrected_ci_upper": -1.9
+   },
+   {
+    "delta": 1.0,
+    "gamma": 4,
+    "corrected": -1.35,
+    "corrected_ci_upper": 0.1
+   },
+   {
+    "delta": 1.0,
+    "gamma": 6,
+    "corrected": 0.65,
+    "corrected_ci_upper": 2.1
+   },
+   {
+    "delta": 1.0,
+    "gamma": 8,
+    "corrected": 2.65,
+    "corrected_ci_upper": 4.1
+   },
+   {
+    "delta": 1.0,
+    "gamma": 10,
+    "corrected": 4.65,
+    "corrected_ci_upper": 6.1
+   },
+   {
+    "delta": 1.0,
+    "gamma": 15,
+    "corrected": 9.65,
+    "corrected_ci_upper": 11.1
+   },
+   {
+    "delta": 1.0,
+    "gamma": 20,
+    "corrected": 14.65,
+    "corrected_ci_upper": 16.1
+   }
+  ]
+ },
+ "benchmark": [
+  {
+   "dropped": "Lead time (lead, log lead)",
+   "aipw_pp": [
+    -4.75,
+    -6.17,
+    -3.34
+   ],
+   "shift_pp": 0.36
+  },
+  {
+   "dropped": "Bookings that day",
+   "aipw_pp": [
+    -4.72,
+    -6.01,
+    -3.44
+   ],
+   "shift_pp": 0.39
+  },
+  {
+   "dropped": "Attendance history (4 vars)",
+   "aipw_pp": [
+    -5.19,
+    -6.65,
+    -3.73
+   ],
+   "shift_pp": -0.08
+  },
+  {
+   "dropped": "Booking date",
+   "aipw_pp": [
+    -5.31,
+    -6.79,
+    -3.83
+   ],
+   "shift_pp": -0.2
+  },
+  {
+   "dropped": "Neighbourhood",
+   "aipw_pp": [
+    -6.22,
+    -7.66,
+    -4.77
+   ],
+   "shift_pp": -1.11
+  },
+  {
+   "dropped": "Demographics and health (8 vars)",
+   "aipw_pp": [
+    -4.0,
+    -5.43,
+    -2.58
+   ],
+   "shift_pp": 1.11
+  },
+  {
+   "dropped": "Booking time and weekdays (5 vars)",
+   "aipw_pp": [
+    -5.15,
+    -6.62,
+    -3.68
+   ],
+   "shift_pp": -0.04
+  },
+  {
+   "dropped": "All covariates (raw comparison)",
+   "aipw_pp": [
+    -5.73,
+    -6.95,
+    -4.5
+   ],
+   "shift_pp": -0.62
+  }
+ ],
+ "benchmark_reference_pp": -5.11,
+ "design_gap": {
+  "aipw": -5.349460052703924,
+  "natural_experiment": -5.46,
+  "gap": 0.11,
+  "gap_ci": [
+   -1.68,
+   1.9
+  ]
+ },
+ "blackout_patient_mix": [
+  {
+   "covariate": "mon_or_fri",
+   "smd": 0.549
+  },
+  {
+   "covariate": "pre_days_since",
+   "smd": -0.274
+  },
+  {
+   "covariate": "pre_visits",
+   "smd": -0.129
+  },
+  {
+   "covariate": "log_lead",
+   "smd": -0.101
+  },
+  {
+   "covariate": "pre_noshows",
+   "smd": -0.094
+  },
+  {
+   "covariate": "pre_any_noshow",
+   "smd": -0.076
+  },
+  {
+   "covariate": "lead",
+   "smd": -0.067
+  },
+  {
+   "covariate": "appt_wday",
+   "smd": 0.027
+  },
+  {
+   "covariate": "same_day_bookings",
+   "smd": 0.025
+  },
+  {
+   "covariate": "Age",
+   "smd": -0.025
+  },
+  {
+   "covariate": "book_wday",
+   "smd": 0.024
+  },
+  {
+   "covariate": "neigh_code",
+   "smd": -0.017
+  },
+  {
+   "covariate": "book_hour_sin",
+   "smd": -0.015
+  },
+  {
+   "covariate": "book_hour_cos",
+   "smd": 0.012
+  },
+  {
+   "covariate": "Hypertension",
+   "smd": -0.011
+  },
+  {
+   "covariate": "Scholarship",
+   "smd": -0.006
+  },
+  {
+   "covariate": "Diabetes",
+   "smd": -0.005
+  },
+  {
+   "covariate": "Handicap",
+   "smd": -0.005
+  },
+  {
+   "covariate": "male",
+   "smd": 0.001
+  },
+  {
+   "covariate": "Alcoholism",
+   "smd": 0.001
+  }
+ ],
+ "blackout_patient_mix_max": 0.549,
+ "leave_one_day_out": [
+  {
+   "left_out": "09 May",
+   "itt_pp": -4.19,
+   "per_sms_pp": -5.13,
+   "did_pp": -4.11
+  },
+  {
+   "left_out": "13 May",
+   "itt_pp": -4.41,
+   "per_sms_pp": -5.4,
+   "did_pp": -4.48
+  },
+  {
+   "left_out": "16 May",
+   "itt_pp": -4.25,
+   "per_sms_pp": -5.21,
+   "did_pp": -3.89
+  },
+  {
+   "left_out": "17 May",
+   "itt_pp": -4.67,
+   "per_sms_pp": -5.72,
+   "did_pp": -4.46
+  },
+  {
+   "left_out": "18 May",
+   "itt_pp": -4.84,
+   "per_sms_pp": -5.92,
+   "did_pp": -4.36
+  },
+  {
+   "left_out": "19 May",
+   "itt_pp": -4.96,
+   "per_sms_pp": -6.08,
+   "did_pp": -4.84
+  },
+  {
+   "left_out": "20 May",
+   "itt_pp": -4.1,
+   "per_sms_pp": -5.01,
+   "did_pp": -4.04
+  }
+ ],
+ "permutation_placebo": {
+  "n": 1000,
+  "true_did_pp": -4.29,
+  "placebo_mean_pp": -0.06,
+  "placebo_sd_pp": 1.33,
+  "placebo_p2.5": -2.56,
+  "placebo_p97.5": 2.5,
+  "p_value": 0.002
+ },
+ "nearby_days_only": {
+  "days": "blackout days vs working days 10-14 and 24-25 May",
+  "itt_pp": -2.5,
+  "placebo_0_2_pp": 0.07,
+  "per_sms_pp": -3.06
+ }
+}

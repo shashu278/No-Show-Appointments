@@ -1,0 +1,310 @@
+{
+ "simcore_check": {
+  "single": {
+   "simcore_cost": 1187.7779,
+   "03_cost": 1187.7779,
+   "simcore_util": 0.639178,
+   "03_util": 0.639178
+  },
+  "flat20": {
+   "simcore_cost": 912.2507,
+   "03_cost": 912.2507,
+   "simcore_util": 0.788361,
+   "03_util": 0.788361
+  },
+  "pb": {
+   "simcore_cost": 900.2148,
+   "03_cost": 900.2148,
+   "simcore_util": 0.797833,
+   "03_util": 0.797833
+  }
+ },
+ "rolling_windows": [
+  {
+   "window": "W1",
+   "train": "29 Apr-05-12",
+   "calib": "to 05-17",
+   "test": "to 05-24",
+   "n_train": 27120,
+   "n_test": 10769,
+   "train_days": 10,
+   "test_days": 4,
+   "test_rate": 0.3006778716686786,
+   "test_sms_share": 0.18850403937227225,
+   "auroc": 0.6058240926181254,
+   "pr_auc": 0.38431605527556617,
+   "brier": 0.20446078431940498,
+   "ece_raw": 0.022363760191946302,
+   "ece_cal": 0.012006763114727285,
+   "mean_raw": 0.30434821978332816,
+   "mean_cal": 0.30489731123118535
+  },
+  {
+   "window": "W2",
+   "train": "29 Apr-05-19",
+   "calib": "to 05-25",
+   "test": "to 06-03",
+   "n_train": 41405,
+   "n_test": 14199,
+   "train_days": 16,
+   "test_days": 5,
+   "test_rate": 0.2650890907810409,
+   "test_sms_share": 0.6740615536305373,
+   "auroc": 0.5881350035414822,
+   "pr_auc": 0.3313114018300235,
+   "brier": 0.19388980346514295,
+   "ece_raw": 0.045504463841285016,
+   "ece_cal": 0.038859205208547645,
+   "mean_raw": 0.3039435300245927,
+   "mean_cal": 0.3029221466236697
+  },
+  {
+   "window": "W3 (main)",
+   "train": "29 Apr-05-24",
+   "calib": "to 05-31",
+   "test": "to 06-08",
+   "n_train": 46384,
+   "n_test": 17345,
+   "train_days": 18,
+   "test_days": 6,
+   "test_rate": 0.2599596425482848,
+   "test_sms_share": 0.6554626693571635,
+   "auroc": 0.6004619254272177,
+   "pr_auc": 0.332896127763821,
+   "brier": 0.18792482183935752,
+   "ece_raw": 0.04378491624110578,
+   "ece_cal": 0.00662998594982261,
+   "mean_raw": 0.3019630280944992,
+   "mean_cal": 0.2577145061646292
+  }
+ ],
+ "repeated_cv": {
+  "LightGBM": {
+   "mean": 0.6268680319796267,
+   "sd": 0.005517667481205109,
+   "min": 0.6140901384387099,
+   "max": 0.6353661588830565,
+   "n": 25
+  },
+  "Logistic": {
+   "mean": 0.6123274486350304,
+   "sd": 0.005447826717397043,
+   "min": 0.5998711788021165,
+   "max": 0.6254964668064245,
+   "n": 25
+  }
+ },
+ "training_seeds": {
+  "auroc": {
+   "mean": 0.6006929339271666,
+   "sd": 0.0014648627464424618,
+   "min": 0.599277078611725,
+   "max": 0.6031911886901036
+  },
+  "ece": {
+   "mean": 0.007816885719076998,
+   "sd": 0.001101272707176409,
+   "min": 0.006734304625529425,
+   "max": 0.010095947169547013
+  }
+ },
+ "sim_replications": {
+  "EV rule, SMOTE": {
+   "utilisation_mean": 0.8884299999999999,
+   "utilisation_std": 0.0013123769783615362,
+   "utilisation_min": 0.8859,
+   "utilisation_max": 0.8902,
+   "mean_wait_mean": 18.04251,
+   "mean_wait_std": 0.19593131137665978,
+   "mean_wait_min": 17.7607,
+   "mean_wait_max": 18.279,
+   "overtime_mean": 25.06628,
+   "overtime_std": 0.3537503476244855,
+   "overtime_min": 24.6324,
+   "overtime_max": 25.6445,
+   "cost_mean": 1199.72776,
+   "cost_std": 11.43840762627774,
+   "cost_min": 1183.6157,
+   "cost_max": 1216.233,
+   "booked_mean": 24.04336,
+   "booked_std": 0.007268684735065098,
+   "booked_min": 24.0302,
+   "booked_max": 24.0516
+  },
+  "EV rule, calibrated": {
+   "utilisation_mean": 0.84046,
+   "utilisation_std": 0.001616030802786717,
+   "utilisation_min": 0.8383,
+   "utilisation_max": 0.843,
+   "mean_wait_mean": 12.25892,
+   "mean_wait_std": 0.1647734660408381,
+   "mean_wait_min": 12.0026,
+   "mean_wait_max": 12.5002,
+   "overtime_mean": 15.10855,
+   "overtime_std": 0.39774439935996847,
+   "overtime_min": 14.5865,
+   "overtime_max": 15.9084,
+   "cost_mean": 1022.78645,
+   "cost_std": 10.432957288989966,
+   "cost_min": 1010.2007,
+   "cost_max": 1044.0581,
+   "booked_mean": 22.080779999999997,
+   "booked_std": 0.005919046469754022,
+   "booked_min": 22.069,
+   "booked_max": 22.089
+  },
+  "Flat 20%": {
+   "utilisation_mean": 0.78716,
+   "utilisation_std": 0.0018234277854877843,
+   "utilisation_min": 0.7844,
+   "utilisation_max": 0.7898,
+   "mean_wait_mean": 7.6875,
+   "mean_wait_std": 0.11939695696848121,
+   "mean_wait_min": 7.5169,
+   "mean_wait_max": 7.9092,
+   "overtime_mean": 5.39227,
+   "overtime_std": 0.16426233794350634,
+   "overtime_min": 5.1085,
+   "overtime_max": 5.6269,
+   "cost_mean": 917.25384,
+   "cost_std": 5.48554736926448,
+   "cost_min": 910.0454,
+   "cost_max": 928.2454,
+   "booked_mean": 20.0,
+   "booked_std": 0.0,
+   "booked_min": 20.0,
+   "booked_max": 20.0
+  },
+  "One per slot": {
+   "utilisation_mean": 0.63724,
+   "utilisation_std": 0.001952889596924991,
+   "utilisation_min": 0.6339,
+   "utilisation_max": 0.6397,
+   "mean_wait_mean": 1.6780899999999999,
+   "mean_wait_std": 0.03889122865977194,
+   "mean_wait_min": 1.6275,
+   "mean_wait_max": 1.7565,
+   "overtime_mean": 1.8373300000000001,
+   "overtime_std": 0.1038487580838382,
+   "overtime_min": 1.7058,
+   "overtime_max": 2.0263,
+   "cost_mean": 1194.4442199999999,
+   "cost_std": 6.027150926488128,
+   "cost_min": 1184.3808,
+   "cost_max": 1202.2389,
+   "booked_mean": 16.0,
+   "booked_std": 0.0,
+   "booked_min": 16.0,
+   "booked_max": 16.0
+  },
+  "PB minus flat (cost)": {
+   "cost_mean": -12.629215275351175,
+   "cost_std": 4.659987244045561,
+   "cost_min": -20.97598489606186,
+   "cost_max": -6.412324919904101
+  },
+  "Poisson-binomial rule": {
+   "utilisation_mean": 0.7967,
+   "utilisation_std": 0.0016519348924485472,
+   "utilisation_min": 0.7939,
+   "utilisation_max": 0.7992,
+   "mean_wait_mean": 8.105419999999999,
+   "mean_wait_std": 0.12560268751547862,
+   "mean_wait_min": 7.9095,
+   "mean_wait_max": 8.3052,
+   "overtime_mean": 5.774179999999999,
+   "overtime_std": 0.17883065732698053,
+   "overtime_min": 5.5572,
+   "overtime_max": 6.1648,
+   "cost_mean": 904.6245999999999,
+   "cost_std": 3.521346020739457,
+   "cost_min": 899.8031,
+   "cost_max": 910.0237,
+   "booked_mean": 20.27594,
+   "booked_std": 0.008704558192885004,
+   "booked_min": 20.2632,
+   "booked_max": 20.2862
+  }
+ },
+ "sim_replications_caps_met_share": {
+  "EV rule, SMOTE": 0.0,
+  "EV rule, calibrated": 0.0,
+  "Flat 20%": 1.0,
+  "One per slot": 1.0,
+  "Poisson-binomial rule": 1.0
+ },
+ "window_simulation": [
+  {
+   "window": "W1",
+   "tuned_s": 3,
+   "tuned_alpha": 0.02,
+   "test_rate": 0.3006778716686786,
+   "util_single": 0.600705557235598,
+   "util_flat": 0.7453419293387793,
+   "util_pb": 0.8003835933312707,
+   "wait_flat": 6.294714366643746,
+   "wait_pb": 9.303996257443053,
+   "ot_flat": 3.825901480421904,
+   "ot_pb": 6.369986437425538,
+   "cost_single": 1298.5140093177818,
+   "cost_flat": 986.8750594246495,
+   "cost_pb": 930.7928382048377,
+   "caps_flat": true,
+   "caps_pb": true,
+   "pb_minus_flat": [
+    -56.08222121981178,
+    -65.6558717986536,
+    -46.50857064096996
+   ],
+   "booked_pb": 21.6568
+  },
+  {
+   "window": "W2",
+   "tuned_s": 3,
+   "tuned_alpha": 0.02,
+   "test_rate": 0.2650890907810409,
+   "util_single": 0.6354279099078686,
+   "util_flat": 0.7856589656584533,
+   "util_pb": 0.8391775445011562,
+   "wait_flat": 7.511461526504473,
+   "wait_pb": 11.324748507711869,
+   "ot_flat": 4.875965082807095,
+   "ot_pb": 8.652804135781722,
+   "cost_single": 1196.7277779172662,
+   "cost_flat": 910.5189856393522,
+   "cost_pb": 903.0847908576835,
+   "caps_flat": true,
+   "caps_pb": false,
+   "pb_minus_flat": [
+    -7.434194781668658,
+    -18.61639156143104,
+    3.7480019980937236
+   ],
+   "booked_pb": 21.6328
+  },
+  {
+   "window": "W3 (main)",
+   "tuned_s": 0,
+   "tuned_alpha": 0.3,
+   "test_rate": 0.2599596425482848,
+   "util_single": 0.6391784677107089,
+   "util_flat": 0.7883609375733431,
+   "util_pb": 0.7974564746180917,
+   "wait_flat": 7.667555888231416,
+   "wait_pb": 8.018454612919852,
+   "ot_flat": 5.293734959066839,
+   "ot_pb": 5.721014255804106,
+   "cost_single": 1187.7779465129097,
+   "cost_flat": 912.2507038759388,
+   "cost_pb": 900.1067917430925,
+   "caps_flat": true,
+   "caps_pb": true,
+   "pb_minus_flat": [
+    -12.143912132846427,
+    -19.63821483937791,
+    -4.649609426314944
+   ],
+   "booked_pb": 20.2622
+  }
+ ]
+}

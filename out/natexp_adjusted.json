@@ -1,0 +1,85 @@
+{
+ "uptake": 0.8168569849894097,
+ "rows": [
+  {
+   "spec": "Lead-day matched only",
+   "blackout_effect_3plus": [
+    4.38,
+    3.5,
+    5.25
+   ],
+   "placebo_1_2": [
+    -0.14,
+    -1.89,
+    1.61
+   ],
+   "per_sms": [
+    -5.36,
+    -6.43,
+    -4.28
+   ]
+  },
+  {
+   "spec": "+ weekday",
+   "blackout_effect_3plus": [
+    4.12,
+    3.22,
+    5.01
+   ],
+   "placebo_1_2": [
+    -0.31,
+    -2.08,
+    1.46
+   ],
+   "per_sms": [
+    -5.04,
+    -6.13,
+    -3.94
+   ]
+  },
+  {
+   "spec": "+ weekday + date trend",
+   "blackout_effect_3plus": [
+    3.64,
+    2.73,
+    4.54
+   ],
+   "placebo_1_2": [
+    -0.3,
+    -2.08,
+    1.47
+   ],
+   "per_sms": [
+    -4.46,
+    -5.56,
+    -3.34
+   ]
+  },
+  {
+   "spec": "+ weekday + trend + patient covariates",
+   "blackout_effect_3plus": [
+    3.42,
+    2.52,
+    4.32
+   ],
+   "placebo_1_2": [
+    -0.12,
+    -1.88,
+    1.64
+   ],
+   "per_sms": [
+    -4.19,
+    -5.29,
+    -3.08
+   ]
+  }
+ ],
+ "nearby_days": {
+  "itt_pp": -2.5,
+  "per_sms": [
+   -3.06,
+   -4.59,
+   -1.63
+  ]
+ }
+}

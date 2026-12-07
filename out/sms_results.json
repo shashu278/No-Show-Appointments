@@ -1,0 +1,693 @@
+{
+ "cohort_n": 43436,
+ "treated_share": 0.8168569849894097,
+ "noshow_rate": 0.2857767750253246,
+ "blackout_days": [
+  "2016-05-09",
+  "2016-05-13",
+  "2016-05-16",
+  "2016-05-17",
+  "2016-05-18",
+  "2016-05-19",
+  "2016-05-20"
+ ],
+ "raw_all_visits": 0.108804462786639,
+ "raw_all_visits_rates": [
+  0.16694875724661826,
+  0.27575322003325725
+ ],
+ "raw_full_3plus": -0.05111342489664167,
+ "raw_full_3plus_rates": [
+  0.3268666449298989,
+  0.27575322003325725
+ ],
+ "full_3plus_n": 60017,
+ "raw_cohort": -0.054730752311180186,
+ "raw_cohort_rates": [
+  0.33048397234443744,
+  0.27575322003325725
+ ],
+ "estimates": {
+  "Stratified by lead-time day": [
+   -5.81,
+   -7.06,
+   -4.55
+  ],
+  "IPTW (stabilised)": [
+   -5.29,
+   -7.0,
+   -3.97
+  ],
+  "AIPW (doubly robust)": [
+   -5.35,
+   -6.8,
+   -3.9
+  ],
+  "X-learner (average)": [
+   -5.17,
+   NaN,
+   NaN
+  ]
+ },
+ "potential_outcomes": {
+  "no_sms": 33.09,
+  "sms": 27.74
+ },
+ "risk_ratio": 0.838,
+ "relative_reduction_pct": 16.2,
+ "e_value": 1.67,
+ "e_value_ci": 1.52,
+ "nnt": 18.7,
+ "by_band": [
+  {
+   "band": "3-6 days",
+   "n": 10810,
+   "sms_share": 0.805,
+   "noshow_no_sms": 25.8,
+   "noshow_sms": 23.1,
+   "aipw_pp": [
+    -1.57,
+    -4.38,
+    1.23
+   ],
+   "x_learner_pp": -2.5
+  },
+  {
+   "band": "7-21 days",
+   "n": 18462,
+   "sms_share": 0.817,
+   "noshow_no_sms": 33.5,
+   "noshow_sms": 28.2,
+   "aipw_pp": [
+    -6.3,
+    -8.48,
+    -4.11
+   ],
+   "x_learner_pp": -4.98
+  },
+  {
+   "band": "22-30 days",
+   "n": 6492,
+   "sms_share": 0.815,
+   "noshow_no_sms": 38.3,
+   "noshow_sms": 29.9,
+   "aipw_pp": [
+    -7.77,
+    -11.33,
+    -4.21
+   ],
+   "x_learner_pp": -7.28
+  },
+  {
+   "band": "31+ days",
+   "n": 7672,
+   "sms_share": 0.836,
+   "noshow_no_sms": 39.1,
+   "noshow_sms": 30.2,
+   "aipw_pp": [
+    -6.34,
+    -10.0,
+    -2.68
+   ],
+   "x_learner_pp": -7.6
+  }
+ ],
+ "gate": [
+  {
+   "dimension": "Age group",
+   "group": "0-12",
+   "n": 7781,
+   "baseline_noshow_pct": 36.8,
+   "aipw_pp": [
+    -7.73,
+    -10.67,
+    -4.79
+   ],
+   "x_learner_pp": -6.14
+  },
+  {
+   "dimension": "Age group",
+   "group": "13-17",
+   "n": 2340,
+   "baseline_noshow_pct": 38.3,
+   "aipw_pp": [
+    -2.99,
+    -9.29,
+    3.3
+   ],
+   "x_learner_pp": -3.94
+  },
+  {
+   "dimension": "Age group",
+   "group": "18-34",
+   "n": 9737,
+   "baseline_noshow_pct": 39.9,
+   "aipw_pp": [
+    -5.59,
+    -9.07,
+    -2.11
+   ],
+   "x_learner_pp": -5.55
+  },
+  {
+   "dimension": "Age group",
+   "group": "35-59",
+   "n": 15061,
+   "baseline_noshow_pct": 30.7,
+   "aipw_pp": [
+    -4.54,
+    -7.1,
+    -1.97
+   ],
+   "x_learner_pp": -5.06
+  },
+  {
+   "dimension": "Age group",
+   "group": "60+",
+   "n": 8517,
+   "baseline_noshow_pct": 24.6,
+   "aipw_pp": [
+    -4.98,
+    -7.86,
+    -2.1
+   ],
+   "x_learner_pp": -4.38
+  },
+  {
+   "dimension": "Baseline risk (no-SMS prediction)",
+   "group": "Low",
+   "n": 14479,
+   "baseline_noshow_pct": 23.8,
+   "aipw_pp": [
+    -1.55,
+    -3.77,
+    0.68
+   ],
+   "x_learner_pp": 0.87
+  },
+  {
+   "dimension": "Baseline risk (no-SMS prediction)",
+   "group": "Medium",
+   "n": 14478,
+   "baseline_noshow_pct": 32.4,
+   "aipw_pp": [
+    -5.49,
+    -8.02,
+    -2.96
+   ],
+   "x_learner_pp": -4.85
+  },
+  {
+   "dimension": "Baseline risk (no-SMS prediction)",
+   "group": "High",
+   "n": 14479,
+   "baseline_noshow_pct": 43.0,
+   "aipw_pp": [
+    -9.01,
+    -11.65,
+    -6.37
+   ],
+   "x_learner_pp": -11.53
+  },
+  {
+   "dimension": "Bolsa Familia",
+   "group": "0",
+   "n": 39249,
+   "baseline_noshow_pct": 32.0,
+   "aipw_pp": [
+    -4.98,
+    -6.49,
+    -3.46
+   ],
+   "x_learner_pp": -5.17
+  },
+  {
+   "dimension": "Bolsa Familia",
+   "group": "1",
+   "n": 4187,
+   "baseline_noshow_pct": 42.9,
+   "aipw_pp": [
+    -8.85,
+    -13.84,
+    -3.86
+   ],
+   "x_learner_pp": -5.14
+  },
+  {
+   "dimension": "Past attendance",
+   "group": "Attended before",
+   "n": 5947,
+   "baseline_noshow_pct": 29.7,
+   "aipw_pp": [
+    -7.07,
+    -11.2,
+    -2.93
+   ],
+   "x_learner_pp": -5.12
+  },
+  {
+   "dimension": "Past attendance",
+   "group": "Missed before",
+   "n": 3165,
+   "baseline_noshow_pct": 34.2,
+   "aipw_pp": [
+    -3.42,
+    -9.5,
+    2.67
+   ],
+   "x_learner_pp": -2.39
+  },
+  {
+   "dimension": "Past attendance",
+   "group": "No earlier visit",
+   "n": 34324,
+   "baseline_noshow_pct": 33.6,
+   "aipw_pp": [
+    -5.23,
+    -6.8,
+    -3.66
+   ],
+   "x_learner_pp": -5.44
+  },
+  {
+   "dimension": "Gender (1 = male)",
+   "group": "0",
+   "n": 29048,
+   "baseline_noshow_pct": 32.7,
+   "aipw_pp": [
+    -4.83,
+    -6.67,
+    -2.99
+   ],
+   "x_learner_pp": -4.49
+  },
+  {
+   "dimension": "Gender (1 = male)",
+   "group": "1",
+   "n": 14388,
+   "baseline_noshow_pct": 33.9,
+   "aipw_pp": [
+    -6.4,
+    -8.73,
+    -4.06
+   ],
+   "x_learner_pp": -6.55
+  }
+ ],
+ "x_learner_spread": {
+  "p10": -15.6,
+  "p50": -4.87,
+  "p90": 4.91
+ },
+ "x_learner_share_negative": 0.732,
+ "balance": [
+  {
+   "covariate": "same_day_bookings",
+   "smd_before": -0.55,
+   "smd_after": -0.019
+  },
+  {
+   "covariate": "male",
+   "smd_before": -0.153,
+   "smd_after": -0.021
+  },
+  {
+   "covariate": "neigh_code",
+   "smd_before": 0.128,
+   "smd_after": -0.002
+  },
+  {
+   "covariate": "log_lead",
+   "smd_before": 0.092,
+   "smd_after": 0.032
+  },
+  {
+   "covariate": "lead",
+   "smd_before": 0.09,
+   "smd_after": 0.026
+  },
+  {
+   "covariate": "appt_wday",
+   "smd_before": -0.088,
+   "smd_after": -0.012
+  },
+  {
+   "covariate": "Handicap",
+   "smd_before": -0.067,
+   "smd_after": -0.011
+  },
+  {
+   "covariate": "Hypertension",
+   "smd_before": -0.061,
+   "smd_after": 0.006
+  },
+  {
+   "covariate": "mon_or_fri",
+   "smd_before": -0.057,
+   "smd_after": -0.01
+  },
+  {
+   "covariate": "Age",
+   "smd_before": -0.053,
+   "smd_after": -0.021
+  },
+  {
+   "covariate": "book_hour_sin",
+   "smd_before": 0.052,
+   "smd_after": -0.001
+  },
+  {
+   "covariate": "book_hour_cos",
+   "smd_before": 0.05,
+   "smd_after": -0.024
+  },
+  {
+   "covariate": "book_day_index",
+   "smd_before": -0.048,
+   "smd_after": -0.017
+  },
+  {
+   "covariate": "Scholarship",
+   "smd_before": 0.045,
+   "smd_after": 0.016
+  },
+  {
+   "covariate": "Diabetes",
+   "smd_before": -0.043,
+   "smd_after": -0.006
+  },
+  {
+   "covariate": "pre_noshows",
+   "smd_before": -0.037,
+   "smd_after": -0.022
+  },
+  {
+   "covariate": "book_wday",
+   "smd_before": 0.035,
+   "smd_after": -0.003
+  },
+  {
+   "covariate": "Alcoholism",
+   "smd_before": -0.034,
+   "smd_after": -0.021
+  },
+  {
+   "covariate": "pre_visits",
+   "smd_before": -0.028,
+   "smd_after": -0.022
+  },
+  {
+   "covariate": "pre_days_since",
+   "smd_before": 0.015,
+   "smd_after": -0.012
+  },
+  {
+   "covariate": "pre_any_noshow",
+   "smd_before": -0.009,
+   "smd_after": -0.023
+  }
+ ],
+ "max_smd_before": 0.55,
+ "max_smd_after": 0.032,
+ "propensity": {
+  "min": 0.021,
+  "p1": 0.177,
+  "p50": 0.879,
+  "p99": 0.975,
+  "max": 0.99,
+  "share_clipped": 0.0049,
+  "max_weight": 9.2
+ },
+ "trimmed_0.05_0.95": {
+  "n": 40518,
+  "aipw_pp": [
+   -5.45,
+   -6.85,
+   -4.05
+  ]
+ },
+ "negative_control_pp": [
+  0.54,
+  -0.33,
+  1.41
+ ],
+ "negative_control_raw_pp": -0.24,
+ "natural_experiment_table": [
+  {
+   "grp": "1-2 days ahead",
+   "blackout": 0,
+   "n": 8882,
+   "noshow": 0.2275,
+   "sms": 0.0
+  },
+  {
+   "grp": "1-2 days ahead",
+   "blackout": 1,
+   "n": 3056,
+   "noshow": 0.2271,
+   "sms": 0.0
+  },
+  {
+   "grp": "3+ days ahead",
+   "blackout": 0,
+   "n": 43436,
+   "noshow": 0.2858,
+   "sms": 0.8169
+  },
+  {
+   "grp": "3+ days ahead",
+   "blackout": 1,
+   "n": 16581,
+   "noshow": 0.3251,
+   "sms": 0.0
+  },
+  {
+   "grp": "Same day",
+   "blackout": 0,
+   "n": 28240,
+   "noshow": 0.0458,
+   "sms": 0.0
+  },
+  {
+   "grp": "Same day",
+   "blackout": 1,
+   "n": 10321,
+   "noshow": 0.0483,
+   "sms": 0.0
+  }
+ ],
+ "natural_experiment": {
+  "uptake_active_days": 0.8169,
+  "itt_pp": [
+   -4.46,
+   -5.32,
+   -3.61
+  ],
+  "placebo_0_2_days_pp": [
+   -0.17,
+   -0.7,
+   0.43
+  ],
+  "did_pp": -4.29,
+  "wald_per_sms_pp": [
+   -5.46,
+   -6.51,
+   -4.42
+  ]
+ },
+ "aipw_full_cohort_pp": [
+  -4.84,
+  -5.7,
+  -3.99
+ ],
+ "full_cohort_max_smd_after": 0.15,
+ "full_cohort_worst_covariate": "mon_or_fri",
+ "lead_table": [
+  {
+   "L": 0,
+   "n": 38561,
+   "sms_share": 0.0,
+   "noshow": 0.0465
+  },
+  {
+   "L": 1,
+   "n": 5213,
+   "sms_share": 0.0,
+   "noshow": 0.2135
+  },
+  {
+   "L": 2,
+   "n": 6725,
+   "sms_share": 0.0,
+   "noshow": 0.2382
+  },
+  {
+   "L": 3,
+   "n": 2735,
+   "sms_share": 0.3313,
+   "noshow": 0.2347
+  },
+  {
+   "L": 4,
+   "n": 5290,
+   "sms_share": 0.5773,
+   "noshow": 0.2327
+  },
+  {
+   "L": 5,
+   "n": 3277,
+   "sms_share": 0.6268,
+   "noshow": 0.2661
+  },
+  {
+   "L": 6,
+   "n": 4037,
+   "sms_share": 0.6649,
+   "noshow": 0.248
+  },
+  {
+   "L": 7,
+   "n": 4906,
+   "sms_share": 0.5809,
+   "noshow": 0.2668
+  },
+  {
+   "L": 8,
+   "n": 2332,
+   "sms_share": 0.6175,
+   "noshow": 0.2873
+  },
+  {
+   "L": 9,
+   "n": 1605,
+   "sms_share": 0.6212,
+   "noshow": 0.2741
+  },
+  {
+   "L": 10,
+   "n": 1391,
+   "sms_share": 0.5018,
+   "noshow": 0.3163
+  },
+  {
+   "L": 11,
+   "n": 987,
+   "sms_share": 0.4883,
+   "noshow": 0.3161
+  },
+  {
+   "L": 12,
+   "n": 1115,
+   "sms_share": 0.5955,
+   "noshow": 0.3166
+  },
+  {
+   "L": 13,
+   "n": 1682,
+   "sms_share": 0.6124,
+   "noshow": 0.3187
+  },
+  {
+   "L": 14,
+   "n": 2913,
+   "sms_share": 0.5812,
+   "noshow": 0.3134
+  },
+  {
+   "L": 15,
+   "n": 1502,
+   "sms_share": 0.6138,
+   "noshow": 0.3342
+  },
+  {
+   "L": 16,
+   "n": 1151,
+   "sms_share": 0.629,
+   "noshow": 0.305
+  },
+  {
+   "L": 17,
+   "n": 1107,
+   "sms_share": 0.5827,
+   "noshow": 0.3162
+  },
+  {
+   "L": 18,
+   "n": 1021,
+   "sms_share": 0.5788,
+   "noshow": 0.3056
+  },
+  {
+   "L": 19,
+   "n": 1044,
+   "sms_share": 0.5345,
+   "noshow": 0.3477
+  },
+  {
+   "L": 20,
+   "n": 1187,
+   "sms_share": 0.5366,
+   "noshow": 0.3437
+  },
+  {
+   "L": 21,
+   "n": 1861,
+   "sms_share": 0.6196,
+   "noshow": 0.309
+  },
+  {
+   "L": 22,
+   "n": 1173,
+   "sms_share": 0.5951,
+   "noshow": 0.3444
+  },
+  {
+   "L": 23,
+   "n": 822,
+   "sms_share": 0.5949,
+   "noshow": 0.3358
+  },
+  {
+   "L": 24,
+   "n": 622,
+   "sms_share": 0.4855,
+   "noshow": 0.3778
+  },
+  {
+   "L": 25,
+   "n": 637,
+   "sms_share": 0.6217,
+   "noshow": 0.4019
+  },
+  {
+   "L": 26,
+   "n": 731,
+   "sms_share": 0.7209,
+   "noshow": 0.3598
+  },
+  {
+   "L": 27,
+   "n": 1013,
+   "sms_share": 0.6762,
+   "noshow": 0.3159
+  },
+  {
+   "L": 28,
+   "n": 1706,
+   "sms_share": 0.6295,
+   "noshow": 0.2948
+  },
+  {
+   "L": 29,
+   "n": 1089,
+   "sms_share": 0.6639,
+   "noshow": 0.3269
+  },
+  {
+   "L": 30,
+   "n": 11081,
+   "sms_share": 0.6141,
+   "noshow": 0.3259
+  }
+ ]
+}
